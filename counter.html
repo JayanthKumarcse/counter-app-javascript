@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+
+body{
+background:linear-gradient(white,black);
+  height: 100vh;
+  margin: 0;
+
+}
+
+
+.increase{
+padding:10px;
+color:black;
+background:linear-gradient(pink,red);
+font-size:20px;
+border-radius:7px;
+margin-right:10px;
+}
+
+.decrease{
+padding:10px;
+color:black;
+background:linear-gradient(pink,red);
+font-size:20px;
+border-radius:7px;
+margin-left:10px;
+}
+
+
+.con{
+margin-left:40%;
+margin-top:200px;
+
+}
+.count{
+font-size:100px;
+font-weight:1500;
+}
+</style>
+<title>Counter app</title>
+</head>
+<body>
+<div class=con>
+<h1 id="count" class=count>0</h1>
+
+<button onclick="increase()" class=increase>Increase</button>
+<button onclick="decrease()" class=decrease>Decrease</button>
+
+<script>
+let count = 0;
+
+function increase() {
+    count++;
+    document.getElementById("count").innerText = count;
+}
+
+function decrease() {
+    count--;
+    document.getElementById("count").innerText = count;
+}
+</script>
+</div>
+</body>
+</html>
